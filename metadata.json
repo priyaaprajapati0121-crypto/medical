@@ -1,0 +1,6 @@
+{
+  "name": "Radha Medical & General Store",
+  "description": "Trusted neighbourhood pharmacy and general store in Dharavi, Mumbai. Medicines, healthcare essentials, personal care, and daily household products. Open daily until 10:00 PM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
